@@ -57,3 +57,17 @@ body:
       render: text
     validations:
       required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of the plugin it is about.
+      options:
+        - "Sending and SMTP"
+        - "Messages and addresses"
+        - "Templates"
+        - "Pawn API (include, natives)"
+        - "Not sure / general"
+    validations:
+      required: false
